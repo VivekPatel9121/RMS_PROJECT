@@ -1,0 +1,7 @@
+RewriteEngine On
+RewriteBase /RMS/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule . /RMS/Routes/index.php [L]
